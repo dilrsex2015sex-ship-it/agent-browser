@@ -5,6 +5,7 @@ import { cn } from "@/lib/utils";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { JotaiProvider } from "@/store/provider";
 import { ThemeProvider } from "@/components/theme-provider";
+import { Analytics } from "@vercel/analytics/next";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -26,6 +27,7 @@ export default function RootLayout({
             <TooltipProvider>{children}</TooltipProvider>
           </JotaiProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
